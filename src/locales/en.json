@@ -54,8 +54,10 @@
     "s4_p1_mid2": ", the area in which I developed my Master's Thesis applied to",
     "s4_p1_rs": "Remote Sensing",
     "s4_p1_after": ".",
-    "s4_p2": "Beyond theory, the Master's represented a qualitative leap at a practical and technical level. I gained confidence across the full lifecycle of Deep Learning models: from data preparation and training from scratch, to applying fine-tuning techniques. I also gained experience deploying and training these models on high-performance remote servers, becoming familiar with the workflows of a professional environment.",
-    "s4_p3": "I am currently taking the results of my thesis a step further, immersed in writing a scientific paper with the goal of publishing it in a peer-reviewed academic journal."
+    "s4_p2": "The master’s also made me very comfortable with the hands-on side of Deep Learning: from preparing data and training models from scratch to fine-tuning them and running them on high-performance servers.",
+    "s4_p3_before": "Today I apply all of this at",
+    "s4_p3_company": "Theker Robotics",
+    "s4_p3_after": ", where I lead the development of a robotic manipulation system. In this project computer vision is just one piece of the puzzle: it has to be integrated with robotics, sensors, mechanics and the industrial plant’s systems, while anticipating edge cases so that everything works in production. But the challenge isn’t only technical: I coordinate the software team with the mechanical team. In that role I often go back to what I learned at hackathons and programming competitions, because every day we have to decide where we can move fast and where it’s worth slowing down so that the final product meets the quality it needs."
   },
   "experience": {
     "label": "Professional Journey",
@@ -67,7 +69,7 @@
       "dates": "Jul 2026 – Present",
       "role": "Deep Learning Engineer",
       "org": "THEKER Robotics",
-      "desc": "I develop the software behind AI-native industrial robots that adapt in real time to heterogeneous objects and changing conditions in logistics and manufacturing. My work sits at the intersection of computer vision and robotics: building and training deep learning models for perception, integrating them into the robot stack with ROS 2, and making them run reliably in real production environments rather than controlled demos."
+      "desc": "I develop the software behind AI-native industrial robots that adapt in real time to heterogeneous objects and changing conditions in logistics and manufacturing. I currently lead a robotic manipulation project at the intersection of computer vision and robotics: building and training deep learning models for perception, integrating them into the robot stack with ROS 2 and with the industrial plant’s systems, and coordinating the software and mechanical teams so that everything runs reliably in production."
     },
     "citius": {
       "dates": "Feb 2025 – Feb 2026",
@@ -355,7 +357,11 @@
       "title": "The Orchestration",
       "instrument": "Clarinet Soloist",
       "desc": "Intermediate music studies concluded in 2018. Currently refining the complex interplay of woodwinds within the Sementeira symphonic context. Music provides the rhythmic discipline necessary for high-stakes technical architecture.",
-      "tags": ["Performance", "Theory", "Woodwind"]
+      "tags": [
+        "Performance",
+        "Theory",
+        "Woodwind"
+      ]
     },
     "sports": {
       "title": "Physical Rigor",

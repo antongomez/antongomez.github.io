@@ -54,8 +54,10 @@
     "s4_p1_mid2": ", área na que desenvolvín o meu Traballo de Fin de Máster (TFM) aplicado á",
     "s4_p1_rs": "Teledetección",
     "s4_p1_after": ".",
-    "s4_p2": "Máis aló da teoría, o máster supuxo un salto cualitativo a nivel práctico e técnico. Adquirín soltura en todo o ciclo de vida dos modelos de Deep Learning: dende a preparación dos datos e o adestramento dende cero, ata a aplicación de técnicas de fine-tuning. Tamén gañei experiencia despregando e adestrando estes modelos en servidores remotos de alto rendemento, familiarizándome cos fluxos de traballo propios dunha contorna profesional.",
-    "s4_p3": "Actualmente, atópome levando un paso máis alá os resultados obtidos no meu TFM, inmerso na redacción dun artigo científico co obxectivo de publicalo nunha revista académica de revisión por pares."
+    "s4_p2": "O máster tamén me deu moita soltura no traballo práctico con modelos de Deep Learning: dende preparar os datos e adestralos dende cero ata aplicar fine-tuning e executalos en servidores de alto rendemento.",
+    "s4_p3_before": "Hoxe aplico todo isto en",
+    "s4_p3_company": "Theker Robotics",
+    "s4_p3_after": ", onde lidero o desenvolvemento dun sistema robótico de manipulación. Neste proxecto a visión por computador é só unha peza máis: hai que integrala coa robótica, os sensores, a mecánica e os sistemas da planta industrial, e anticiparse aos casos límite para que todo funcione en produción. Pero o reto non é só técnico: coordino o equipo de software co de mecánica. Nese papel volvo a miúdo ao que aprendín nos hackathons e nas competicións de programación, porque cada día toca decidir en que podemos avanzar rápido e en que merece a pena determos para que o produto final sexa de calidade."
   },
   "experience": {
     "label": "Percorrido Profesional",
@@ -67,7 +69,7 @@
       "dates": "Xul 2026 – Actualidade",
       "role": "Deep Learning Engineer",
       "org": "THEKER Robotics",
-      "desc": "Desenvolvo o software que hai detrás de robots industriais nativos de IA, capaces de adaptarse en tempo real a obxectos heteroxéneos e condicións cambiantes en loxística e fabricación. O meu traballo está na intersección entre visión artificial e robótica: construír e adestrar modelos de deep learning para percepción, integralos no stack do robot con ROS 2 e facer que funcionen de xeito fiable en contornos reais de produción, non en demos controladas."
+      "desc": "Desenvolvo o software que hai detrás de robots industriais nativos de IA, capaces de adaptarse en tempo real a obxectos heteroxéneos e condicións cambiantes en loxística e fabricación. Actualmente lidero un proxecto de manipulación robótica na intersección entre visión artificial e robótica: construír e adestrar modelos de deep learning para percepción, integralos no stack do robot con ROS 2 e cos sistemas da planta industrial, e coordinar o equipo de software co de mecánica para que todo funcione de xeito fiable en produción."
     },
     "citius": {
       "dates": "Feb 2025 – Feb 2026",
@@ -355,7 +357,11 @@
       "title": "A Orquestración",
       "instrument": "Solista de Clarinete",
       "desc": "Estudos musicais de grao medio rematados en 2018. Actualmente refinando a complexa interacción dos instrumentos de vento madeira no contexto sinfónico da Sementeira. A música proporciona a disciplina rítmica necesaria para a arquitectura técnica de alto nivel.",
-      "tags": ["Interpretación", "Teoría", "Vento Madeira"]
+      "tags": [
+        "Interpretación",
+        "Teoría",
+        "Vento Madeira"
+      ]
     },
     "sports": {
       "title": "Rigor Físico",

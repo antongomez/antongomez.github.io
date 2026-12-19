@@ -152,7 +152,11 @@ export default function About() {
                   {t('about.s4_p1_after')}
                 </p>
                 <p className="mb-5">{t('about.s4_p2')}</p>
-                <p>{t('about.s4_p3')}</p>
+                <p>
+                  {t('about.s4_p3_before')}{' '}
+                  <span className="text-secondary font-medium">{t('about.s4_p3_company')}</span>
+                  {t('about.s4_p3_after')}
+                </p>
               </div>
 
             </div>
