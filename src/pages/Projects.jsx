@@ -285,15 +285,6 @@ export default function Projects() {
                     <span className="material-symbols-outlined text-sm">open_in_new</span>
                     {t("projects.hackupc.devpostBtn")}
                   </a>
-                  <a
-                    href="https://github.com/DaniPVargas/OpenSplitBot"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary md:border-white/25 md:text-white/70 md:hover:border-white/40 md:hover:text-white transition-all duration-300 font-label text-xs uppercase tracking-widest"
-                  >
-                    <span className="material-symbols-outlined text-sm">code</span>
-                    {t("projects.hackupc.githubBtn")}
-                  </a>
                 </div>
               </div>
             </div>
