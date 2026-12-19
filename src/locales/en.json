@@ -84,7 +84,7 @@
       "dates": "Sep 2023 – Dec 2023",
       "role": "Research Assistant",
       "org": "CITMAGA – Galician Centre for Mathematical Research and Technology",
-      "desc": "Collaborated with the statistical classification research group to design and implement multiclass support for the open-source caretEnsemble R package, extending the existing codebase to integrate the team's novel statistical research. The work involved close collaboration between mathematics and software engineering, translating theoretical models into robust, tested features for the open-source community. The contribution shipped in caretEnsemble v4.0 (69k+ downloads).",
+      "desc": "Collaborated with the statistical classification research group to design and implement multiclass support for the open-source caretEnsemble R package, extending the existing codebase to integrate the team's novel statistical research. The work involved close collaboration between mathematics and software engineering, translating theoretical models into robust, tested features for the open-source community. The contribution shipped in caretEnsemble v4.0 (100k+ downloads).",
       "githubBtn": "View on GitHub"
     },
     "gradiant": {
@@ -257,7 +257,7 @@
     "caret": {
       "tag": "Open Source",
       "title": "caretEnsemble",
-      "desc": "Extended the caretEnsemble R package with multiclass classification support, broadening its ensemble methods beyond binary outcomes. Shipped in v4.0 (69k+ downloads).",
+      "desc": "Extended the caretEnsemble R package with multiclass classification support, broadening its ensemble methods beyond binary outcomes. Shipped in v4.0 (100k+ downloads).",
       "tag1": "R",
       "tag2": "Machine Learning",
       "viewBtn": "GitHub"

@@ -84,7 +84,7 @@
       "dates": "Sep 2023 – Dic 2023",
       "role": "Asistente de Investigación",
       "org": "CITMAGA – Centro Gallego de Investigación y Tecnología Matemática",
-      "desc": "Colaboré con el grupo de investigación en clasificación estadística para diseñar e implementar soporte multiclase en el paquete R de código abierto caretEnsemble, extendiendo la base de código existente para integrar la investigación estadística novedosa del equipo. El trabajo implicó una estrecha colaboración entre matemáticas e ingeniería de software, traduciendo modelos teóricos en funcionalidades robustas y testadas para la comunidad de código abierto. La contribución se publicó en la versión 4.0 de caretEnsemble (más de 69k descargas).",
+      "desc": "Colaboré con el grupo de investigación en clasificación estadística para diseñar e implementar soporte multiclase en el paquete R de código abierto caretEnsemble, extendiendo la base de código existente para integrar la investigación estadística novedosa del equipo. El trabajo implicó una estrecha colaboración entre matemáticas e ingeniería de software, traduciendo modelos teóricos en funcionalidades robustas y testadas para la comunidad de código abierto. La contribución se publicó en la versión 4.0 de caretEnsemble (más de 100k descargas).",
       "githubBtn": "Ver en GitHub"
     },
     "gradiant": {
@@ -257,7 +257,7 @@
     "caret": {
       "tag": "Código Abierto",
       "title": "caretEnsemble",
-      "desc": "Extendí el paquete R caretEnsemble con soporte para clasificación multiclase, ampliando sus métodos de ensemble más allá de resultados binarios. Publicado en la versión 4.0 (más de 69k descargas).",
+      "desc": "Extendí el paquete R caretEnsemble con soporte para clasificación multiclase, ampliando sus métodos de ensemble más allá de resultados binarios. Publicado en la versión 4.0 (más de 100k descargas).",
       "tag1": "R",
       "tag2": "Aprendizaje Automático",
       "viewBtn": "GitHub"
