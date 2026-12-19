@@ -187,7 +187,7 @@ export default function Experience() {
                       <span className="px-3 py-1 rounded-md bg-surface-variant text-on-surface-variant text-[10px] font-label uppercase tracking-wider">GANs</span>
                     </div>
                     <a
-                      href="https://github.com/antongomez/Conditional-StyleGAN3"
+                      href="https://github.com/antongomez/stylegan3-ac-multispectral"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="self-start flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant/30 text-on-surface-variant hover:border-primary/50 hover:text-primary transition-all font-label text-xs uppercase tracking-widest"

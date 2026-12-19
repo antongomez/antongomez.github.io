@@ -95,7 +95,7 @@ export default function Projects() {
               </div>
               <div className="flex flex-wrap gap-3 mt-3">
                 <a
-                  href="https://github.com/antongomez/Conditional-StyleGAN3"
+                  href="https://github.com/antongomez/stylegan3-ac-multispectral"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary md:border-white/25 md:text-white/70 md:hover:border-white/40 md:hover:text-white transition-all duration-300 font-label text-xs uppercase tracking-widest"

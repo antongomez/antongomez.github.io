@@ -155,7 +155,7 @@ export default function Education() {
                     </p>
                   </div>
                   <div className="flex gap-3 flex-wrap">
-                    <a href="https://github.com/antongomez/Conditional-StyleGAN3" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 hover:bg-primary hover:text-on-primary transition-all duration-300 font-label text-xs uppercase tracking-tight">
+                    <a href="https://github.com/antongomez/stylegan3-ac-multispectral" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 hover:bg-primary hover:text-on-primary transition-all duration-300 font-label text-xs uppercase tracking-tight">
                       <span className="material-symbols-outlined text-sm">code</span> {t('education.master.githubBtn')}
                     </a>
                     <a
