@@ -102,7 +102,7 @@ export default function Experience() {
                 <div className="absolute -top-24 -right-24 w-64 h-64 bg-secondary/10 rounded-full blur-[80px] pointer-events-none group-hover:bg-secondary/20 transition-all duration-700" />
                 <div className="relative z-10 space-y-6">
                   <div className="flex flex-col gap-3 md:flex-row md:items-center md:gap-4">
-                    <div className="h-12 w-24 md:h-14 md:w-28 shrink-0 flex items-center justify-center bg-inverse-surface dark:bg-surface-container-lowest/80 border border-outline-variant/20 rounded-lg px-3 self-center md:self-auto">
+                    <div className="h-12 w-24 md:h-14 md:w-28 shrink-0 flex items-center justify-center bg-black dark:bg-surface-container-lowest/80 border border-outline-variant/20 rounded-lg px-3 self-center md:self-auto">
                       <img src={import.meta.env.BASE_URL + 'theker_logo.webp'} alt="THEKER Robotics logo" className="max-h-8 w-full object-contain" />
                     </div>
                     <div>
