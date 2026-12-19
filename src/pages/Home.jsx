@@ -12,7 +12,14 @@ const HERO_LQIP = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQELuAu4AAD/2wBDAFA3PE
 
 export default function Home() {
   const canvasRef = useRef(null)
+  const heroRef = useRef(null)
   const [heroLoaded, setHeroLoaded] = useState(false)
+
+  // With prerendered HTML the portrait can finish loading before React
+  // hydrates, so onLoad never fires: check the element once on mount.
+  useEffect(() => {
+    if (heroRef.current?.complete) setHeroLoaded(true)
+  }, [])
   const { t } = useTranslation()
 
   useEffect(() => {
@@ -99,13 +106,13 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap justify-center lg:justify-start gap-6 pt-4 anim-fade-up" style={{ animationDelay: '420ms' }}>
               <Link
-                to="/about"
+                to="/about/"
                 className="px-8 py-4 bg-gradient-to-br from-primary to-primary-dim text-on-primary font-headline font-bold rounded-full shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all duration-300"
               >
                 {t('home.aboutBtn')}
               </Link>
               <Link
-                to="/projects"
+                to="/projects/"
                 className="px-8 py-4 border border-outline-variant/30 text-primary font-headline font-bold rounded-full hover:bg-surface-variant/20 hover:border-primary/50 transition-all duration-300 flex items-center gap-2"
               >
                 {t('home.projectsBtn')}
@@ -132,6 +139,7 @@ export default function Home() {
                   style={{ opacity: heroLoaded ? 0 : 1, transition: 'opacity 600ms ease' }}
                 />
                 <img
+                  ref={heroRef}
                   src={import.meta.env.BASE_URL + 'hero-portrait.webp'}
                   alt="Antón Gómez López"
                   className="relative w-full h-full object-cover transition-all duration-700"

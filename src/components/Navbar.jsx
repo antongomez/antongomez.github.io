@@ -19,6 +19,7 @@ export default function Navbar() {
   const langRef = useRef(null)
 
   const [dark, setDark] = useState(() => {
+    if (typeof window === 'undefined') return true
     const stored = localStorage.getItem('theme')
     if (stored) return stored === 'dark'
     return true
@@ -45,16 +46,19 @@ export default function Navbar() {
     return () => document.removeEventListener('mousedown', handleClickOutside)
   }, [])
 
-const links = [
+  // Trailing slashes match the URLs GitHub Pages serves (and the canonicals
+  // and sitemap), so crawlers don't hit a 301 on every internal link.
+  const links = [
     { to: '/', label: t('nav.home') },
-    { to: '/about', label: t('nav.about') },
-    { to: '/experience', label: t('nav.experience') },
-    { to: '/education', label: t('nav.education') },
-    { to: '/projects', label: t('nav.projects') },
+    { to: '/about/', label: t('nav.about') },
+    { to: '/experience/', label: t('nav.experience') },
+    { to: '/education/', label: t('nav.education') },
+    { to: '/projects/', label: t('nav.projects') },
   ]
 
   return (
     <nav
+      aria-label="Main"
       className="fixed top-0 w-full z-50 backdrop-blur-xl shadow-2xl shadow-black/20"
       style={{
         background: 'var(--p-nav-bg)',
@@ -79,6 +83,7 @@ const links = [
             onClick={() => setMenuOpen(o => !o)}
             className="material-symbols-outlined text-on-background hover:text-primary transition-colors duration-300"
             aria-label="Toggle menu"
+            aria-expanded={menuOpen}
           >
             {menuOpen ? 'close' : 'menu'}
           </button>
@@ -106,6 +111,7 @@ const links = [
               onClick={() => setLangOpen(o => !o)}
               className="material-symbols-outlined text-primary hover:text-secondary transition-colors duration-300"
               aria-label="Change language"
+              aria-expanded={langOpen}
             >
               translate
             </button>

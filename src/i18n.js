@@ -16,14 +16,15 @@ i18n
       gl: { translation: gl },
       es: { translation: es },
     },
-    lng: localStorage.getItem('lang') || 'en',
+    // The prerendered HTML is always English; the stored choice applies in the browser
+    lng: (typeof window !== 'undefined' && localStorage.getItem('lang')) || 'en',
     fallbackLng: 'en',
     interpolation: { escapeValue: false },
   })
 
 // Keep <html lang> in sync so crawlers and screen readers see the real language
 const syncHtmlLang = (lng) => {
-  document.documentElement.setAttribute('lang', lng)
+  if (typeof document !== 'undefined') document.documentElement.setAttribute('lang', lng)
 }
 syncHtmlLang(i18n.language)
 i18n.on('languageChanged', syncHtmlLang)

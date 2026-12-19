@@ -4,12 +4,13 @@
 
 // Post-build step: turns the single-page build into one static HTML file per
 // route, each with its own <title>, description, canonical and Open Graph
-// tags. Without this, GitHub Pages answers every deep link with a 404 status
-// and search engines refuse to index them.
+// tags, and with the page content already rendered inside #root (from the SSR
+// bundle in dist-ssr). Without this, GitHub Pages answers every deep link with
+// a 404 status, and crawlers only see an empty shell with no text or links.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 import { ROUTES, SITE_URL } from '../src/seo/siteMeta.js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -18,11 +19,13 @@ const dist = join(root, 'dist')
 const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
 const template = readFileSync(join(dist, 'index.html'), 'utf8')
+const { render: renderApp } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')).href)
 
-function render({ title, description, url }) {
+function render({ title, description, url }, body = '') {
   const t = escape(title)
   const d = escape(description)
   return template
+    .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${t}</title>`)
     .replace(/(<meta\s+name="description"\s+content=")[\s\S]*?(")/, `$1${d}$2`)
     .replace(/(<meta\s+property="og:title"\s+content=")[\s\S]*?(")/, `$1${t}$2`)
@@ -37,15 +40,16 @@ function render({ title, description, url }) {
 const urlFor = (path) => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}/`)
 
 for (const route of ROUTES) {
-  const html = render({ ...route, url: urlFor(route.path) })
+  const url = urlFor(route.path)
+  const html = render({ ...route, url }, renderApp(url.slice(SITE_URL.length)))
   const outDir = route.path === '/' ? dist : join(dist, route.path)
   mkdirSync(outDir, { recursive: true })
   writeFileSync(join(outDir, 'index.html'), html)
   console.log(`prerendered ${route.path}`)
 }
 
-// GitHub Pages serves 404.html for anything unmatched; keep the SPA shell there
-// so unknown deep links still boot the router instead of showing a bare error.
+// GitHub Pages serves 404.html for anything unmatched; keep the empty SPA shell
+// there so unknown deep links still boot the router instead of a bare error.
 writeFileSync(join(dist, '404.html'), render({ ...ROUTES[0], url: urlFor('/') }))
 
 const lastmod = new Date().toISOString().slice(0, 10)
