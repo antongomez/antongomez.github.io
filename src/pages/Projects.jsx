@@ -248,12 +248,12 @@ export default function Projects() {
             </div>
           </div>
 
-          {/* OpenSplit */}
+          {/* OpenSplitBot */}
           <div className="md:col-span-1 lg:col-span-4 group relative overflow-hidden rounded-xl border border-outline-variant/10 hover:border-primary/30 transition-all duration-500 bg-surface-container md:min-h-[22rem]" data-animate style={{ transitionDelay: '0ms' }}>
             <div className="relative aspect-video md:aspect-auto md:absolute md:inset-0">
               <img
                 src={import.meta.env.BASE_URL + 'opensplit.webp'}
-                alt="OpenSplit, a Telegram bot for splitting group expenses"
+                alt="OpenSplitBot, a Telegram bot for splitting group expenses"
                 className="w-full h-full object-cover card-img"
               />
               <div

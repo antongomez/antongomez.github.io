@@ -18,7 +18,7 @@ export const ROUTES = [
     priority: '1.0',
     title: 'Antón Gómez López — AI Engineer & Software Engineer',
     description:
-      'Antón Gómez López, AI Engineer from Galicia, Spain. Deep learning for robot perception, MSc in Artificial Intelligence and a dual degree in Computer Engineering & Mathematics.',
+      'Antón Gómez López, AI Engineer from Galicia, Spain. Deep learning and computer vision for industrial robots at THEKER Robotics. MSc in Artificial Intelligence and a dual degree in Computer Engineering & Mathematics.',
   },
   {
     path: '/about',
@@ -32,7 +32,7 @@ export const ROUTES = [
     priority: '0.8',
     title: 'Experience — Antón Gómez López',
     description:
-      'Professional experience of Antón Gómez López: AI Engineer at Theker Robotics, and researcher at CiTIUS, CITMAGA and Gradiant.',
+      'Professional experience of Antón Gómez López: Deep Learning Engineer at THEKER Robotics, previously at CiTIUS, CITMAGA and Gradiant.',
   },
   {
     path: '/education',

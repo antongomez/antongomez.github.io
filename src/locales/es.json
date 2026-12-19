@@ -8,7 +8,7 @@
     "other": "Personal"
   },
   "footer": {
-    "copyright": "© 2024 Antón Gómez López.",
+    "copyright": "© {{year}} Antón Gómez López.",
     "backToTop": "Volver Arriba",
     "downloadCV": "Descargar CV"
   },
@@ -45,7 +45,7 @@
     "s3_b1": "nos enseñó el rigor: conocer los algoritmos a fondo, entender sus implicaciones de rendimiento y saber optimizar el código para buscar siempre la solución más eficiente y limpa.",
     "s3_b2_label": "Los hackathons",
     "s3_b2": "me acercaron a la realidad del desarrollo ágil: saber construir un prototipo funcional (MVP) en tiempo limitado, gestionar los esfuerzos y decidir dónde invertir el tiempo en las fases iniciales de un proyecto.",
-    "s3_closing": "Creo firmemente que estas dos habilidades —el diseño eficiente y el desarrollo ágil— se complementan a la perfección en un entorno de producción real. Además, en la edición de 2025 del HackUDC quise ir un paso más allá y colaboré como voluntario en la organización. Mi objetivo era ayudar a mantener vivo un evento que considero vital para los estudiantes, al mismo tiempo que mejoraba mis soft skills y habilidades de comunicación, trabajando codo a codo con los patrocinadores para diseñar retos que fueran verdaderamente estimulantes para los participantes.",
+    "s3_closing": "Creo firmemente que estas dos habilidades —el diseño eficiente y el desarrollo ágil— se complementan a la perfección en un entorno de producción real. Además, en la edición de 2026 del HackUDC quise ir un paso más allá y colaboré como voluntario en la organización. Mi objetivo era ayudar a mantener vivo un evento que considero vital para los estudiantes, al mismo tiempo que mejoraba mis soft skills y habilidades de comunicación, trabajando codo a codo con los patrocinadores para diseñar retos que fueran verdaderamente estimulantes para los participantes.",
     "s4_title": "Especialización y presente",
     "s4_p1_before": "Tras graduarme en 2024, decidí consolidar mi pasión cursando el",
     "s4_p1_master": "Máster en Inteligencia Artificial",
@@ -56,14 +56,14 @@
     "s4_p1_after": ".",
     "s4_p2": "El máster también me dio mucha soltura en el trabajo práctico con modelos de Deep Learning: desde preparar los datos y entrenarlos desde cero hasta aplicar fine-tuning y ejecutarlos en servidores de alto rendimiento.",
     "s4_p3_before": "Hoy aplico todo esto en",
-    "s4_p3_company": "Theker Robotics",
+    "s4_p3_company": "THEKER Robotics",
     "s4_p3_after": ", donde lidero el desarrollo de un sistema robótico de manipulación. En este proyecto la visión por computador es solo una pieza más: hay que integrarla con la robótica, los sensores, la mecánica y los sistemas de la planta industrial, y anticiparse a los casos límite para que todo funcione en producción. Pero el reto no es solo técnico: coordino al equipo de software con el de mecánica. En ese papel vuelvo a menudo a lo que aprendí en los hackathons y en las competiciones de programación, porque cada día toca decidir en qué podemos avanzar rápido y en qué merece la pena detenernos para que el producto final sea de calidad."
   },
   "experience": {
     "label": "Trayectoria Profesional",
     "title1": "Trayectoria",
     "title2": "Técnica.",
-    "subtitle": "De la investigación en PLN a la IA generativa para teledetección — una progresión a través del aprendizaje profundo aplicado y la contribución al código abierto.",
+    "subtitle": "De la investigación en PLN y la IA generativa para teledetección a la percepción para robots industriales — una progresión a través del aprendizaje profundo aplicado y la contribución al código abierto.",
     "completed": "Completado",
     "theker": {
       "dates": "Jul 2026 – Actualidad",
@@ -77,14 +77,14 @@
       "org": "CiTIUS – Centro de Investigación en Tecnologías Inteligentes",
       "desc": "En el marco de mi tesis de máster, rediseñé StyleGAN3 para abordar tareas de clasificación bajo condiciones de escasez severa de datos y desequilibrio de clases, aplicado a imágenes multiespectrales adquiridas con dron. Extendí el discriminador de la red con una cabeza de clasificación completamente conectada y entrené el modelo de extremo a extremo desde cero en conjuntos de datos multidimensionales. Los resultados están siendo redactados como manuscrito para su envío a una revista científica de primer nivel.",
       "achievementsLabel": "Resultado Clave",
-      "achievement1": "Accuracy Media dentro de 2,5 puntos porcentuales de los modelos Vision Transformer del estado del arte.",
+      "achievement1": "Logré la mayor accuracy media (90,4%) en 8 conjuntos de datos de referencia, con la menor varianza entre conjuntos (±4,2 pp frente a ±8,3 pp de ViT).",
       "githubBtn": "Ver en GitHub"
     },
     "citmaga": {
       "dates": "Sep 2023 – Dic 2023",
       "role": "Asistente de Investigación",
       "org": "CITMAGA – Centro Gallego de Investigación y Tecnología Matemática",
-      "desc": "Colaboré con el grupo de investigación en clasificación estadística para diseñar e implementar soporte multiclase en el paquete R de código abierto caretEnsemble, extendiendo la base de código existente para integrar la investigación estadística novedosa del equipo. El trabajo implicó una estrecha colaboración entre matemáticas e ingeniería de software, traduciendo modelos teóricos en funcionalidades robustas y testadas para la comunidad de código abierto.",
+      "desc": "Colaboré con el grupo de investigación en clasificación estadística para diseñar e implementar soporte multiclase en el paquete R de código abierto caretEnsemble, extendiendo la base de código existente para integrar la investigación estadística novedosa del equipo. El trabajo implicó una estrecha colaboración entre matemáticas e ingeniería de software, traduciendo modelos teóricos en funcionalidades robustas y testadas para la comunidad de código abierto. La contribución se publicó en la versión 4.0 de caretEnsemble (más de 69k descargas).",
       "githubBtn": "Ver en GitHub"
     },
     "gradiant": {
@@ -100,7 +100,7 @@
       "dates": "Jul 2022 – Ago 2022",
       "role": "Prácticas de Investigación en PLN",
       "org": "CiTIUS – Centro de Investigación en Tecnologías Inteligentes",
-      "desc": "Beca de iniciación a la investigación de un mes dentro del grupo de PLN, centrada en el estudio de arquitecturas de traducción automática neuronal para escenarios de bajos recursos lingüísticos. Entrené y evalué un modelo de traducción gallego–español con OpenNMT, alcanzando una puntuación BLEU de 64,3%."
+      "desc": "Beca de iniciación a la investigación de un mes dentro del grupo de PLN, centrada en el estudio de arquitecturas de traducción automática neuronal para escenarios de bajos recursos lingüísticos. Entrené y evalué un modelo de traducción gallego–español con OpenNMT, alcanzando una puntuación BLEU de 64,3."
     },
     "stack": {
       "title": "Skills",
@@ -257,7 +257,7 @@
     "caret": {
       "tag": "Código Abierto",
       "title": "caretEnsemble",
-      "desc": "Extendí el paquete R caretEnsemble con soporte para clasificación multiclase, ampliando sus métodos de ensemble más allá de resultados binarios.",
+      "desc": "Extendí el paquete R caretEnsemble con soporte para clasificación multiclase, ampliando sus métodos de ensemble más allá de resultados binarios. Publicado en la versión 4.0 (más de 69k descargas).",
       "tag1": "R",
       "tag2": "Aprendizaje Automático",
       "viewBtn": "GitHub"
@@ -283,7 +283,7 @@
     },
     "hackupc": {
       "label": "HackUPC · 2024",
-      "title": "OpenSplit",
+      "title": "OpenSplitBot",
       "desc": "Bot de Telegram para gestionar gastos en grupo y minimizar transferencias al saldar cuentas, con una interfaz web complementaria.",
       "devpostBtn": "Devpost",
       "githubBtn": "GitHub"

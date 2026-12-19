@@ -8,7 +8,7 @@
     "other": "Personal"
   },
   "footer": {
-    "copyright": "© 2024 Antón Gómez López.",
+    "copyright": "© {{year}} Antón Gómez López.",
     "backToTop": "Back to Top",
     "downloadCV": "Download CV"
   },
@@ -45,7 +45,7 @@
     "s3_b1": "taught us rigour: knowing algorithms in depth, understanding their performance implications, and knowing how to optimise code to always seek the most efficient and clean solution.",
     "s3_b2_label": "Hackathons",
     "s3_b2": "brought me closer to the reality of agile development: knowing how to build a functional prototype (MVP) in limited time, managing effort and deciding where to invest time in the early stages of a project.",
-    "s3_closing": "I firmly believe these two skills — efficient design and agile development — complement each other perfectly in a real production environment. Furthermore, in the 2025 edition of HackUDC I wanted to go a step further and volunteered as part of the organising team. My goal was to help keep alive an event I consider vital for students, while also improving my soft skills and communication abilities, working side by side with sponsors to design challenges that would be truly stimulating for participants.",
+    "s3_closing": "I firmly believe these two skills — efficient design and agile development — complement each other perfectly in a real production environment. Furthermore, in the 2026 edition of HackUDC I wanted to go a step further and volunteered as part of the organising team. My goal was to help keep alive an event I consider vital for students, while also improving my soft skills and communication abilities, working side by side with sponsors to design challenges that would be truly stimulating for participants.",
     "s4_title": "Specialisation and the Present",
     "s4_p1_before": "After graduating in 2024, I decided to consolidate my passion by pursuing the",
     "s4_p1_master": "Master's in Artificial Intelligence",
@@ -56,14 +56,14 @@
     "s4_p1_after": ".",
     "s4_p2": "The master’s also made me very comfortable with the hands-on side of Deep Learning: from preparing data and training models from scratch to fine-tuning them and running them on high-performance servers.",
     "s4_p3_before": "Today I apply all of this at",
-    "s4_p3_company": "Theker Robotics",
+    "s4_p3_company": "THEKER Robotics",
     "s4_p3_after": ", where I lead the development of a robotic manipulation system. In this project computer vision is just one piece of the puzzle: it has to be integrated with robotics, sensors, mechanics and the industrial plant’s systems, while anticipating edge cases so that everything works in production. But the challenge isn’t only technical: I coordinate the software team with the mechanical team. In that role I often go back to what I learned at hackathons and programming competitions, because every day we have to decide where we can move fast and where it’s worth slowing down so that the final product meets the quality it needs."
   },
   "experience": {
     "label": "Professional Journey",
     "title1": "The Technical",
     "title2": "Trajectory.",
-    "subtitle": "From NLP research to generative AI for remote sensing — a progression through applied deep learning and open-source contribution.",
+    "subtitle": "From NLP research and generative AI for remote sensing to perception for industrial robots — a progression through applied deep learning and open-source contribution.",
     "completed": "Completed",
     "theker": {
       "dates": "Jul 2026 – Present",
@@ -77,14 +77,14 @@
       "org": "CiTIUS – Research Center in Intelligent Technologies",
       "desc": "As part of my Master's thesis research, I redesigned StyleGAN3 to tackle classification tasks under conditions of severe data scarcity and class imbalance, applied to drone-acquired multispectral imagery. I extended the network discriminator with a fully connected classification head and trained the model end-to-end from scratch on multidimensional datasets. The results are currently being written up as a manuscript for submission to a top-tier peer-reviewed journal.",
       "achievementsLabel": "Key Result",
-      "achievement1": "Achieved Average Accuracy within 2.5 percentage points of state-of-the-art Vision Transformer models.",
+      "achievement1": "Achieved the highest average accuracy (90.4%) across 8 benchmark datasets, with the lowest cross-dataset variance (±4.2 pp vs ±8.3 pp for ViT).",
       "githubBtn": "View on GitHub"
     },
     "citmaga": {
       "dates": "Sep 2023 – Dec 2023",
       "role": "Research Assistant",
       "org": "CITMAGA – Galician Centre for Mathematical Research and Technology",
-      "desc": "Collaborated with the statistical classification research group to design and implement multiclass support for the open-source caretEnsemble R package, extending the existing codebase to integrate the team's novel statistical research. The work involved close collaboration between mathematics and software engineering, translating theoretical models into robust, tested features for the open-source community.",
+      "desc": "Collaborated with the statistical classification research group to design and implement multiclass support for the open-source caretEnsemble R package, extending the existing codebase to integrate the team's novel statistical research. The work involved close collaboration between mathematics and software engineering, translating theoretical models into robust, tested features for the open-source community. The contribution shipped in caretEnsemble v4.0 (69k+ downloads).",
       "githubBtn": "View on GitHub"
     },
     "gradiant": {
@@ -100,7 +100,7 @@
       "dates": "Jul 2022 – Aug 2022",
       "role": "NLP Research Intern",
       "org": "CiTIUS – Research Center in Intelligent Technologies",
-      "desc": "A one-month research initiation scholarship within the NLP group, focused on studying neural machine translation architectures for low-resource language scenarios. Trained and evaluated a Galician–Spanish translation model using OpenNMT, achieving a BLEU score of 64.3%."
+      "desc": "A one-month research initiation scholarship within the NLP group, focused on studying neural machine translation architectures for low-resource language scenarios. Trained and evaluated a Galician–Spanish translation model using OpenNMT, achieving a BLEU score of 64.3."
     },
     "stack": {
       "title": "Skills",
@@ -257,7 +257,7 @@
     "caret": {
       "tag": "Open Source",
       "title": "caretEnsemble",
-      "desc": "Extended the caretEnsemble R package with multiclass classification support, broadening its ensemble methods beyond binary outcomes.",
+      "desc": "Extended the caretEnsemble R package with multiclass classification support, broadening its ensemble methods beyond binary outcomes. Shipped in v4.0 (69k+ downloads).",
       "tag1": "R",
       "tag2": "Machine Learning",
       "viewBtn": "GitHub"
@@ -283,7 +283,7 @@
     },
     "hackupc": {
       "label": "HackUPC · 2024",
-      "title": "OpenSplit",
+      "title": "OpenSplitBot",
       "desc": "Telegram bot for managing group expenses and minimizing transfers when balancing accounts, with an accompanying web interface.",
       "devpostBtn": "Devpost",
       "githubBtn": "GitHub"
